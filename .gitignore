@@ -49,6 +49,7 @@ ignition/deployments/chain-31337
 # === Documentation générée ===
 docs/
 *.html
+!frontend/index.html
 
 # === Fichiers de débogage ===
 debug/

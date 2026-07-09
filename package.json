@@ -1,19 +1,15 @@
 {
-  "name": "smart-contract-saas",
+  "name": "equipment-rental-dapp",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "Equipment rental dApp with on-chain escrow — Solidity/Hardhat + React + Express/MongoDB (PFE project)",
+  "license": "MIT",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
     "compile": "hardhat compile",
     "test": "hardhat test",
     "deploy": "hardhat run scripts/deploy.js --network mumbai",
+    "deploy:local": "hardhat run scripts/deploy-local.js --network localhost",
     "node": "hardhat node"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
     "@web3-storage/w3up-client": "^17.3.0",
     "body-parser": "^2.2.0",
